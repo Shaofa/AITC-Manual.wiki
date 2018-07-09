@@ -47,24 +47,23 @@
     |5|串口线|4套|Micro USB/Mini USB/DB9 RS232|
     |6|下载器|2套|若需要|
     |7|其它配件|4套|若需要|
-3. 邮寄样品前打印并填写[样品清单表]()随样品一并邮寄，邮寄地址如下：
+3. 邮寄样品前打印并填写[样品清单表](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E9%98%BF%E9%87%8C%E4%BA%91IoT%E6%8A%80%E6%9C%AF%E8%AE%A4%E8%AF%81%E6%A0%B7%E5%93%81%E9%82%AE%E5%AF%84%E6%B8%85%E5%8D%95.pdf)随样品一并邮寄，邮寄地址如下：
     ```
     收件姓名：璇枢
     收件地址：杭州市余杭区文一西路969号8号楼小邮局
     联系方式：15601890931
     ```
 #### 硬件测试
-1. 下载[硬件测试申请表]()，完整填写后以邮件附件形式回复
-2. 硬件测试对样品要求详见[硬件测试样机要求]()
-3. 下载[自测记录模板]()详细填写自测结果
-4. 硬件测试样品邮寄地址：
+1. 下载[硬件测试申请表](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E7%A1%AC%E4%BB%B6%E6%B5%8B%E8%AF%95%E7%94%B3%E8%AF%B7%E8%A1%A8/2G_4G_Wi-Fi%E9%80%9A%E7%94%A8-%E7%A1%AC%E4%BB%B6%E6%B5%8B%E8%AF%95%E7%94%B3%E8%AF%B7%E8%A1%A8-%E5%85%AC%E5%8F%B8-%E5%9E%8B%E5%8F%B7.docx)，完整填写后以邮件附件形式回复
+2. 硬件测试对样品要求详见[硬件测试样机要求](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E6%A0%B7%E6%9C%BA%E8%A6%81%E6%B1%82/2G_4G_Wi-Fi_BLE%E7%A1%AC%E4%BB%B6%E6%B5%8B%E8%AF%95%E6%A0%B7%E6%9C%BA%E8%A6%81%E6%B1%82.pdf)
+3. 硬件测试样品邮寄地址：
     ```
     收件姓名：王佳
     收件单位：深圳信息通信研究院
     收件地址：广东省深圳市福田区深南大道1006号深圳国际创新中心G栋
     联系方式：15603023733
     ```
-5. 测试结果参考[测试结果模板]()
+4. 测试结果参考:<br>[测试记录模板](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E5%8D%97%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/Wi-Fi%E6%B5%8B%E8%AF%95%E8%AE%B0%E5%BD%95%E6%A8%A1%E7%89%88.xlsx)<br>[测试结果模板](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E5%8D%97%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/IoT%E6%8A%80%E6%9C%AF%E8%AE%A4%E8%AF%81%E6%B5%8B%E8%AF%95%E7%BB%93%E6%9E%9C%E6%A8%A1%E7%89%88-%E7%A1%AC%E4%BB%B6-Wi-Fi.pdf)
 
 ### 2G/4G
 #### 软件测试
@@ -82,24 +81,23 @@
 2. 邮寄样品前确保按照规范自测通过，填写自测报告并上传至认证测试服务
     > [2G软件测试规范](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E6%B5%8B%E8%AF%95%E8%A7%84%E8%8C%83/GPRS.zip)
     > [4G软件测试规范](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E6%B5%8B%E8%AF%95%E8%A7%84%E8%8C%83/4G.zip)
-3. 邮寄样品前打印并填写[样品清单表]()随样品一并邮寄，邮寄地址如下：
+3. 邮寄样品前打印并填写[样品清单表](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E9%98%BF%E9%87%8C%E4%BA%91IoT%E6%8A%80%E6%9C%AF%E8%AE%A4%E8%AF%81%E6%A0%B7%E5%93%81%E9%82%AE%E5%AF%84%E6%B8%85%E5%8D%95.pdf)随样品一并邮寄，邮寄地址如下：
     ```
     收件姓名：少舒
     收件地址：杭州市西湖区转塘河山路369号中大园区7号楼小邮局
     联系方式：18557515801
     ```
 #### 硬件测试
-1. 下载[硬件测试申请表]()，完整填写后以邮件附件形式回复
-2. 硬件测试对样品要求详见[硬件测试样机要求]()
-3. 下载[自测记录模板]()详细填写自测结果
-4. 硬件测试样品邮寄地址：
+1. 下载[硬件测试申请表](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E7%A1%AC%E4%BB%B6%E6%B5%8B%E8%AF%95%E7%94%B3%E8%AF%B7%E8%A1%A8/2G_4G_Wi-Fi%E9%80%9A%E7%94%A8-%E7%A1%AC%E4%BB%B6%E6%B5%8B%E8%AF%95%E7%94%B3%E8%AF%B7%E8%A1%A8-%E5%85%AC%E5%8F%B8-%E5%9E%8B%E5%8F%B7.docx)，完整填写后以邮件附件形式回复
+2. 硬件测试对样品要求详见[硬件测试样机要求](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E6%A0%B7%E6%9C%BA%E8%A6%81%E6%B1%82/2G_4G_Wi-Fi_BLE%E7%A1%AC%E4%BB%B6%E6%B5%8B%E8%AF%95%E6%A0%B7%E6%9C%BA%E8%A6%81%E6%B1%82.pdf)
+3. 硬件测试样品邮寄地址：
     ```
     收件姓名：王佳
     收件单位：深圳信息通信研究院
     收件地址：广东省深圳市福田区深南大道1006号深圳国际创新中心G栋
     联系方式：15603023733
     ```
-5. 测试结果参考[测试结果模板]()
+4. 测试结果参考:<br>[GPRS测试记录模板](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E5%8D%97%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/GPRS%E6%B5%8B%E8%AF%95%E8%AE%B0%E5%BD%95%E6%A8%A1%E7%89%88.xlsx)<br>[GPRS测试结果模板](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E5%8D%97%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/IoT%E6%8A%80%E6%9C%AF%E8%AE%A4%E8%AF%81%E6%B5%8B%E8%AF%95%E7%BB%93%E6%9E%9C%E6%A8%A1%E7%89%88-%E7%A1%AC%E4%BB%B6-GPRS.pdf)<br>[LTE测试记录模板](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E5%8D%97%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/LTE%E6%B5%8B%E8%AF%95%E8%AE%B0%E5%BD%95%E6%A8%A1%E7%89%88.xlsx)<br>[LTE测试结果模板](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E5%8D%97%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/IoT%E6%8A%80%E6%9C%AF%E8%AE%A4%E8%AF%81%E6%B5%8B%E8%AF%95%E7%BB%93%E6%9E%9C%E6%A8%A1%E7%89%88-%E7%A1%AC%E4%BB%B6-LTE.pdf)
 
 ### LoRa
 #### 软件测试
@@ -121,23 +119,22 @@ Coming soon...
     |6|下载器|2套|若需要|
     |7|其它配件|4套|若需要|
 2. 邮寄样品前确保按照[规范](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E6%B5%8B%E8%AF%95%E8%A7%84%E8%8C%83/NB-IoT.zip)自测通过，填写自测报告并上传至认证测试服务
-3. 邮寄样品前打印并填写[样品清单表]()随样品一并邮寄，邮寄地址如下：
+3. 邮寄样品前打印并填写[样品清单表](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E9%98%BF%E9%87%8C%E4%BA%91IoT%E6%8A%80%E6%9C%AF%E8%AE%A4%E8%AF%81%E6%A0%B7%E5%93%81%E9%82%AE%E5%AF%84%E6%B8%85%E5%8D%95.pdf)随样品一并邮寄，邮寄地址如下：
     ```
     收件姓名：少舒
     收件地址：杭州市西湖区转塘河山路369号中大园区7号楼小邮局
     联系方式：18557515801
     ```
 #### 硬件测试
-1. 下载[硬件测试申请表]()，完整填写后以邮件附件形式回复
+1. 下载[硬件测试申请表](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E7%A1%AC%E4%BB%B6%E6%B5%8B%E8%AF%95%E7%94%B3%E8%AF%B7%E8%A1%A8/NB-IoT%E7%A1%AC%E4%BB%B6%E6%B5%8B%E8%AF%95%E7%94%B3%E8%AF%B7%E8%A1%A8-%E5%85%AC%E5%8F%B8-%E5%9E%8B%E5%8F%B7.docx)，完整填写后以邮件附件形式回复
 2. 硬件测试对样品要求详见[硬件测试样机要求]()
-3. 下载[自测记录模板]()详细填写自测结果
-4. 硬件测试样品邮寄地址：
+3. 硬件测试样品邮寄地址：
     ```
     收件姓名：霍中杰
     收件单位：中国信息通信研究院
     收件地址：北京市海淀区学院路51号首享科技大厦三层
     联系方式：15201534102
     ```
-5. 测试结果参考[测试结果模板]()
+4. 测试结果参考:<br>[测试记录模板](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E4%BF%A1%E9%80%9A%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/NB-IoT%E6%B5%8B%E8%AF%95%E8%AE%B0%E5%BD%95%E6%A8%A1%E6%9D%BF.xlsx)<br>[测试结果模板](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E4%BF%A1%E9%80%9A%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/IoT%E6%8A%80%E6%9C%AF%E8%AE%A4%E8%AF%81%E6%B5%8B%E8%AF%95%E7%BB%93%E6%9E%9C%E6%A8%A1%E6%9D%BF-%E7%A1%AC%E4%BB%B6-NB-IoT.pdf)
 
 ## FAQ
