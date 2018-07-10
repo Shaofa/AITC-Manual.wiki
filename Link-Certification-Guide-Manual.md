@@ -104,7 +104,7 @@
 1. 若设备无法通过串口更改DevEUI等设备密钥，请寄样前请首先发送邮件申请认证密钥，并将申请拿到的密钥烧录至待邮寄的设备中。邮件格式如下：
 
     ```
-    邮件地址：LinkLoRa_Certification@list.alibaba-inc.com
+    邮件地址：LinkWAN_Certification@list.alibaba-inc.com
     邮件主题：[认证密钥申请]xxx公司-xxx型号
     ```
 2. 软件测试对样品要求如下：
