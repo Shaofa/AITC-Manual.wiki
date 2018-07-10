@@ -58,10 +58,10 @@
 2. 硬件测试对样品要求详见[硬件测试样机要求](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E6%A0%B7%E6%9C%BA%E8%A6%81%E6%B1%82/2G_4G_Wi-Fi_BLE%E7%A1%AC%E4%BB%B6%E6%B5%8B%E8%AF%95%E6%A0%B7%E6%9C%BA%E8%A6%81%E6%B1%82.pdf)
 3. 硬件测试样品邮寄地址：
     ```
-    收件姓名：王佳
+    收件姓名：李鹏
     收件单位：深圳信息通信研究院
     收件地址：广东省深圳市福田区深南大道1006号深圳国际创新中心G栋
-    联系方式：15603023733
+    联系方式: 13554865211
     ```
 4. 测试结果参考:<br>[测试记录模板](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E5%8D%97%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/Wi-Fi%E6%B5%8B%E8%AF%95%E8%AE%B0%E5%BD%95%E6%A8%A1%E7%89%88.xlsx)<br>[测试结果模板](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E5%8D%97%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/IoT%E6%8A%80%E6%9C%AF%E8%AE%A4%E8%AF%81%E6%B5%8B%E8%AF%95%E7%BB%93%E6%9E%9C%E6%A8%A1%E7%89%88-%E7%A1%AC%E4%BB%B6-Wi-Fi.pdf)
 
@@ -92,10 +92,10 @@
 2. 硬件测试对样品要求详见[硬件测试样机要求](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E6%A0%B7%E6%9C%BA%E8%A6%81%E6%B1%82/2G_4G_Wi-Fi_BLE%E7%A1%AC%E4%BB%B6%E6%B5%8B%E8%AF%95%E6%A0%B7%E6%9C%BA%E8%A6%81%E6%B1%82.pdf)
 3. 硬件测试样品邮寄地址：
     ```
-    收件姓名：王佳
+    收件姓名：李鹏
     收件单位：深圳信息通信研究院
     收件地址：广东省深圳市福田区深南大道1006号深圳国际创新中心G栋
-    联系方式：15603023733
+    联系方式：13554865211
     ```
 4. 测试结果参考:<br>[GPRS测试记录模板](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E5%8D%97%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/GPRS%E6%B5%8B%E8%AF%95%E8%AE%B0%E5%BD%95%E6%A8%A1%E7%89%88.xlsx)<br>[GPRS测试结果模板](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E5%8D%97%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/IoT%E6%8A%80%E6%9C%AF%E8%AE%A4%E8%AF%81%E6%B5%8B%E8%AF%95%E7%BB%93%E6%9E%9C%E6%A8%A1%E7%89%88-%E7%A1%AC%E4%BB%B6-GPRS.pdf)<br>[LTE测试记录模板](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E5%8D%97%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/LTE%E6%B5%8B%E8%AF%95%E8%AE%B0%E5%BD%95%E6%A8%A1%E7%89%88.xlsx)<br>[LTE测试结果模板](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E5%8D%97%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/IoT%E6%8A%80%E6%9C%AF%E8%AE%A4%E8%AF%81%E6%B5%8B%E8%AF%95%E7%BB%93%E6%9E%9C%E6%A8%A1%E7%89%88-%E7%A1%AC%E4%BB%B6-LTE.pdf)
 
@@ -123,7 +123,16 @@
     联系方式：18566262512
     ```
 #### 硬件测试
-Coming soon...
+1. 下载[硬件测试申请表](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E7%A1%AC%E4%BB%B6%E6%B5%8B%E8%AF%95%E7%94%B3%E8%AF%B7%E8%A1%A8/LoRa-%E7%A1%AC%E4%BB%B6%E6%B5%8B%E8%AF%95%E7%94%B3%E8%AF%B7%E8%A1%A8-%E5%85%AC%E5%8F%B8-%E5%9E%8B%E5%8F%B7%E8%A1%A8.docx)，完整填写后以邮件附件形式回复
+2. 硬件测试对样品要求详见[硬件测试样机要求]()
+3. 硬件测试样品邮寄地址：
+    ```
+    收件姓名：霍中杰
+    收件单位：中国信息通信研究院
+    收件地址：北京市海淀区学院路51号首享科技大厦三层
+    联系方式：15201534102
+    ```
+4. 测试结果参考:<br>[测试记录模板](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E4%BF%A1%E9%80%9A%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/LoRa%E6%B5%8B%E8%AF%95%E8%AE%B0%E5%BD%95%E6%A8%A1%E6%9D%BF.xlsx)<br>[测试结果模板](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E4%BF%A1%E9%80%9A%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/IoT%E6%8A%80%E6%9C%AF%E8%AE%A4%E8%AF%81%E6%B5%8B%E8%AF%95%E7%BB%93%E6%9E%9C%E6%A8%A1%E6%9D%BF-%E7%A1%AC%E4%BB%B6-LoRa.pdf)<br>[综测仪MFG模式参考文件](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E4%BF%A1%E9%80%9A%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/RWC5020A_MFG_Test_Solution_RAN1850001-rev3(1).pdf)
 
 ### NB-IoT
 #### 软件测试
