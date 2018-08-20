@@ -1,6 +1,6 @@
 
 # AliOS Things 认证
-**AliOS Things认证**是由[阿里云IoT技术认证(Alibaba Cloud Technical  Certification，简称AITC)](https://github.com/AITC-LinkCertification/Link-Certification-Guide-Manual/wiki)提供，服务于使用AliOS Things的芯片供应商，用以确保AliOS Things稳定可靠的运行的在各类硬件平台上。为了给开发者提供一致的开发体验，AliOS Things认证对芯片功能、性能、稳定性和安全等提出统一的要求，满足这些要求即可获得阿里云IoT技术认证颁发的AliOS Things认证证书。
+**AliOS Things认证**是由[阿里云IoT技术认证(Alibaba Cloud Technical  Certification，简称AITC)](https://github.com/AICT-LinkCertification/Link-Certification-Guide-Manual/wiki)提供，服务于使用AliOS Things的芯片供应商，用以确保AliOS Things稳定可靠的运行的在各类硬件平台上。为了给开发者提供一致的开发体验，AliOS Things认证对芯片功能、性能、稳定性和安全等提出统一的要求，满足这些要求即可获得阿里云IoT技术认证颁发的AliOS Things认证证书。
 
 ## 为什么做AliOS Things认证？
 - 基于认证通过的芯片可以获得可靠且一致的开发体验，使开发人员能够专注于应用代码研发

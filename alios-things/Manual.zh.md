@@ -146,7 +146,7 @@
     <td><a href="Docs-uMesh">uMesh 测试规范</a></td>
   </tr>
   <tr>
-    <td rowspan="1">安全版</td>
+    <td rowspan="1">专业版</td>
     <td>AliOS Things 安全测试</td>
     <td>必测</td>
     <td><a href="Manual-Security">安全自测指南</a></td>
