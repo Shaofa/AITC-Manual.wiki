@@ -4,7 +4,7 @@
 ## 简介
 ## 为什么做AITC?
 ## 认证分类
-#### [1. AliOS Things认证](Certificate-Process)
+#### [1. AliOS Things认证](AliOS-Things认证指导)
 #### [2. 模组认证](模组认证指导)
 ## 相关介绍
 #### [1. 阿里云Link测试认证服务介绍](https://files.alicdn.com/tpsservice/0628d075dab4308885fafd922a9cb649.pdf?spm=a2c56.196084.1067565.1.283d25c8ourQdd&file=0628d075dab4308885fafd922a9cb649.pdf)
