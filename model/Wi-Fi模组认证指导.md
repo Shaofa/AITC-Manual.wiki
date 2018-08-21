@@ -1,4 +1,9 @@
 
+
+
+
+
+*
 * [Step1. 移植适配](#step1)
 * [Step2. 认证申请](#step2)
 * [Step3. 商家自测](#step3)
@@ -8,10 +13,9 @@
 
 ![](assets/process.png)
 
-
-| 编号 | 规范 | 备注 |
-| :--: | -- | -- |
-|1|[软件测试规范](Wi-Fi模组自测规范)||
+|编号|规范|备注|
+|--|--|--|
+|1|[软件测试规范](Wi-Fi模组自测规范)|d|
 |2|[硬件测试规范](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E5%8D%97%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/IoT%E6%8A%80%E6%9C%AF%E8%AE%A4%E8%AF%81%E6%B5%8B%E8%AF%95%E7%BB%93%E6%9E%9C%E6%A8%A1%E7%89%88-%E7%A1%AC%E4%BB%B6-Wi-Fi.pd)|[测试记录参考表](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E5%8D%97%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/Wi-Fi%E6%B5%8B%E8%AF%95%E8%AE%B0%E5%BD%95%E6%A8%A1%E7%89%88.xlsx)|
 
 <a id="step1"></a>
