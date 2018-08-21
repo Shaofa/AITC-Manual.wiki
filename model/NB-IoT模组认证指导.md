@@ -1,4 +1,11 @@
+## 认证规范
 
+|编号|规范|备注|
+|--|--|--|
+|1|[NB-IoT软件规范](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E6%B5%8B%E8%AF%95%E8%A7%84%E8%8C%83/NB-IoT.zip)||
+|2|[NB-IoT硬件测试规范](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E4%BF%A1%E9%80%9A%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/IoT%E6%8A%80%E6%9C%AF%E8%AE%A4%E8%AF%81%E6%B5%8B%E8%AF%95%E7%BB%93%E6%9E%9C%E6%A8%A1%E6%9D%BF-%E7%A1%AC%E4%BB%B6-NB-IoT.pdf)||
+
+## 认证流程
 * [Step1. 移植适配](#step1)
 * [Step2. 认证申请](#step2)
 * [Step3. 商家自测](#step3)
@@ -68,7 +75,6 @@
     收件地址：北京市海淀区学院路51号首享科技大厦三层
     联系方式：15201534102
     ```
-4. 测试结果参考:<br>[测试记录模板](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E4%BF%A1%E9%80%9A%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/NB-IoT%E6%B5%8B%E8%AF%95%E8%AE%B0%E5%BD%95%E6%A8%A1%E6%9D%BF.xlsx)<br>[测试结果模板](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/%E4%BF%A1%E9%80%9A%E9%99%A2%E8%87%AA%E6%B5%8B%E7%9B%B8%E5%85%B3/IoT%E6%8A%80%E6%9C%AF%E8%AE%A4%E8%AF%81%E6%B5%8B%E8%AF%95%E7%BB%93%E6%9E%9C%E6%A8%A1%E6%9D%BF-%E7%A1%AC%E4%BB%B6-NB-IoT.pdf)
 
 > **注意：**
 > 1. <a style="color:#ff0000">务必确保邮寄的硬件与自测的硬件相同</a>
