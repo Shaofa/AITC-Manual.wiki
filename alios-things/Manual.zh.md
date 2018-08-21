@@ -2,14 +2,11 @@
 
 # AliOS Things 自测指南
 
-* [AliOS Things 认证芯片类型](#chip)
-  * [Wi-Fi SoC 类](#chip-wifi-soc)
-  * [MCU 类](#chip-mcu)
-  * [Bluetooth SoC 类](#chip-bluetooth-soc)
-  * [2G/4G/NB-IoT SoC 类](#chip-2g-4g-nbiot-soc)
-
-<a id="chip"></a>
-## AliOS Things 认证芯片分类
+* [Wi-Fi SoC 类](#chip-wifi-soc)
+* [MCU 类](#chip-mcu)
+* [Bluetooth SoC 类](#chip-bluetooth-soc)
+* [2G/4G/NB-IoT SoC 类](#chip-2g-4g-nbiot-soc)
+---
 
 <a id="chip-wifi-soc"></a>
 ### Wi-Fi SoC 类认证
