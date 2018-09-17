@@ -11,7 +11,7 @@
 * [AOS-3-25 长时间断网后重连](#长时间断网后重连)
 * [AOS-3-26 反复建立连接和断开连接](#反复建立连接和断开连接)
 
-自测帮助详见 [AliOS Things MQTT 通道自测指南](https://github.com/alibaba/AliOS-Things/wiki/Manual-Channel-MQTT)
+自测帮助详见 [AliOS Things MQTT 通道自测指南](Manual-Channel-MQTT)
 
 
 ### 设备认证

@@ -1,2 +1,4 @@
 backup
 assets
+.vscode
+.DS_Store
