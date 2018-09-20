@@ -220,11 +220,13 @@
 
 **预期结果**：
 
-1.3x24小时稳定工作，无离线 
+1.3x24小时稳定工作 
 
 2.成功率≥99.5% 
 
-3.系统无crash，fail，error，assert，abort，内存泄漏，阻塞等异常
+3. 离线次数≤3次
+
+4.系统无crash，fail，error，assert，abort，内存泄漏，阻塞等异常
 
 **备注**：
 1.服务端相关操作详见[LinkKit通道测试指南](Manual-Channel-LinkKit)
